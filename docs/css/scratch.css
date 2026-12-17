@@ -1,0 +1,58 @@
+/* My own stylesheet for scratch.html */
+body {
+  margin: 0;
+  background-color: #edf3f8;
+  color: #25332f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+h1, h2 { font-family: Verdana, Arial, sans-serif; line-height: 1.2; }
+h1 { font-size: 44px; margin: 0 0 12px; }
+h2 { color: #1c3f5e; margin-top: 0; }
+a { color: #1f5f95; }
+
+/* The menu stays at the top while you scroll */
+.menu { position: sticky; top: 0; background-color: #1c3f5e; padding: 14px 24px; }
+.menu a { color: white; margin-right: 24px; }
+#about, #photos, #favorites, #video, #tableau { scroll-margin-top: 80px; }
+
+.banner { background-color: #c9dcec; padding: 56px 24px; text-align: center; }
+.banner a { color: #25332f; }
+
+.content { max-width: 960px; margin: 0 auto; padding: 48px 24px; }
+
+/* Two divs side by side */
+.columns { display: flex; gap: 40px; align-items: center; margin-bottom: 56px; }
+.left, .right { flex: 1; }
+.last { margin-bottom: 0; align-items: flex-start; }
+.last .right img { aspect-ratio: 4 / 5; object-fit: cover; object-position: bottom; }
+.last ol { margin-top: 0; }
+.right img { width: 100%; height: auto; display: block; }
+.caption { font-size: 16px; margin: 8px 0 0; }
+
+/* Photo gallery: 4 columns. Wide photos take 2 columns, tall photos take 1. */
+.photos-block { margin-bottom: 56px; }
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.wide { grid-column: span 2; }
+.tall { grid-column: span 1; }
+.photo img { width: 100%; height: auto; display: block; object-fit: cover; }
+.wide img { aspect-ratio: 3 / 2; }
+.tall img { aspect-ratio: 3 / 4; }
+
+.block { background-color: white; padding: 32px; margin-bottom: 40px; }
+.video { width: 100%; aspect-ratio: 16 / 9; border: 0; }
+
+.graph { width: 100%; height: 560px; border: 0; }
+
+/* On phones, stack the two columns */
+@media (max-width: 700px) {
+  .columns { flex-direction: column; align-items: stretch; }
+  h1 { font-size: 34px; }
+  .wide { grid-column: span 4; }
+  .tall { grid-column: span 2; }
+  /* Let the wide graph scroll sideways instead of squishing */
+  #tableau { overflow-x: auto; }
+  .graph { width: 640px; }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ask search engines not to list this page -->
+  <meta name="robots" content="noindex">
+  <title>Sheep Roundup | Bleu Packer</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Bleu Packer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Résumé</a></li>
+          <li class="nav-item"><a class="nav-link active" href="webapp.html">Web App</a></li>
+          <li class="nav-item"><a class="nav-link" href="scratch.html">From Scratch</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="page-top"><div class="container">
+    <h1>Sheep Roundup</h1>
+    <p class="mb-0">I grew up herding sheep at my uncle's ranch. Now it's your turn.</p>
+  </div></header>
+  <main class="container">
+    <section>
+      <div class="d-flex flex-wrap align-items-center gap-4 mb-3">
+        <button class="btn btn-forest btn-lg" id="start" type="button">Start</button>
+        <p class="mb-0">Sheep in: <strong id="count"></strong></p>
+        <p class="mb-0">Time: <strong id="time"></strong></p>
+        <p class="mb-0">Best: <strong id="best"></strong></p>
+      </div>
+      <p class="mb-3" id="message" aria-live="polite">Move with your mouse, your finger, or the arrow keys. Sheep run away from the horse, so push them into the pen.</p>
+      <canvas id="game" width="800" height="480" tabindex="0" aria-label="Sheep herding game. Move the rider with a mouse, a finger, or the arrow keys."></canvas>
+    </section>
+  </main>
+  <footer>
+    <div class="container">Bleu Packer, 2026</div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/webapp.js"></script>
+</body>
+</html>
